@@ -1,15 +1,17 @@
 # New well planed project
 
-## Contact
-Franta Vomáčka - franta.vomacka@natur.cuni.cz
+![](https://img.shields.io/badge/Status-work%20in%20progress-orange)
+![](https://img.shields.io/badge/Year-2026-blue)
 
-Analysis of butterfly species richness across 45 urban parks in Prague (2023-2024 field season).
+## Contact
+Eva
+Lauri
 
 ## Project Overview
-- **Research question:** How does park size and connectivity affect butterfly diversity?
+- **Research question:** How does well managed project on github do?
   - **Study area:** Prague, Czech Republic
-- **Sampling period:** May-September 2023-2024
-- **Status:** Data analysis in progress
+- **Sampling period:** January 2026
+- **Status:** Creating preliminary structure and workflows
 
 ## Repository Structure
 
